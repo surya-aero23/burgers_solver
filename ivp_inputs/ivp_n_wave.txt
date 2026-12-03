@@ -1,0 +1,21 @@
+# N-wave: states 0, -1, 1, 0 with jumps at -1, 0 and 1.
+# Two outer shocks and a central fan form an N-wave; amplitude and TV decay like t^(-1/2).
+
+run_tests           = false
+run_problem         = true
+
+problem_name        = n_wave
+flux                = burgers
+jump_positions      = [-1.0, 0.0, 1.0]
+states              = [0.0, -1.0, 1.0, 0.0]
+
+spacings            = [0.0625, 0.015625]
+precision           = float64
+
+final_time          = 100.0
+number_of_snapshots = 101
+x_min               = -20.0
+x_max               = 20.0
+number_of_points    = 2001
+output_directory    = results
+plot                = true

@@ -1,0 +1,9 @@
+# problem_name = shock_test
+# flux = burgers
+# delta = 0.25
+# precision = float64
+# jump_positions = [0.0]
+# states = [1.0, 0.0]
+# all numbers written at float64 precision
+# each row: t_start, x_start, t_end, x_end
+0.0000000000000000e+00,0.0000000000000000e+00,1.0000000000000000e+00,5.0000000000000000e-01

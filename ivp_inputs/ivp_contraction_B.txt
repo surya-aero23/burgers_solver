@@ -1,0 +1,21 @@
+# L1 contraction, run B: run A with a zero-mass perturbation of the middle state.
+# States -0.75 on (0, 0.5) and -1.25 on (0.5, 1): same mass and far states as run A.
+
+run_tests           = false
+run_problem         = true
+
+problem_name        = contraction_B
+flux                = burgers
+jump_positions      = [0.0, 0.5, 1.0]
+states              = [2.0, -0.75, -1.25, 1.0]
+
+spacings            = [0.25, 0.0625]
+precision           = float64
+
+final_time          = 8.0
+number_of_snapshots = 81
+x_min               = -2.0
+x_max               = 14.0
+number_of_points    = 2001
+output_directory    = results
+plot                = true

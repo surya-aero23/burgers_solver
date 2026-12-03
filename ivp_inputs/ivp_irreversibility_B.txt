@@ -1,0 +1,21 @@
+# Irreversibility, run B: two shocks (1 | 0.5 | 0), jumps at -0.5 and 0.5.
+# The shocks (speeds 3/4 and 1/4) merge at t = 2, x = 1 into the shock of run A.
+
+run_tests           = false
+run_problem         = true
+
+problem_name        = irreversibility_B
+flux                = burgers
+jump_positions      = [-0.5, 0.5]
+states              = [1.0, 0.5, 0.0]
+
+spacings            = [0.5, 0.25, 0.125]
+precision           = float64
+
+final_time          = 4.0
+number_of_snapshots = 41
+x_min               = -2.0
+x_max               = 4.0
+number_of_points    = 2001
+output_directory    = results
+plot                = true

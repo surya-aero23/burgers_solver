@@ -1,0 +1,30 @@
+# Input file for the initial value problem (front tracking).
+# Format: key = value. Text after '#' is a comment.
+# Lists go in brackets. A single number is accepted wherever a list is expected.
+
+# What to run
+run_tests           = true      # true runs the three Burgers test problems
+run_problem         = false       # true solves the problem defined below
+
+# Problem definition
+problem_name        = interaction          # used in output file names
+flux                = burgers               # available: burgers
+jump_positions      = [0.0, 1.0]            # increasing
+states              = [2.0, -1.0, 1.0]      # one more than jump_positions
+
+# Numerics
+spacings            = [1.0, 0.5, 0.25, 0.01]      # flux grid spacing delta; states must be multiples
+precision           = float64               # float32 or float64
+
+# Output
+final_time          = 4.0
+number_of_snapshots = 41                    # equally spaced times from 0 to final_time
+x_min               = -1.0                  # sampling window; keep all fronts inside
+x_max               = 6.0                   #   for a meaningful conservation check
+number_of_points    = 1401
+output_directory    = results
+plot                = true                  # plot u at final_time for every delta
+
+# Other examples:
+#   shock:       jump_positions = [0.0]   states = [1.0, 0.0]
+#   rarefaction: jump_positions = [0.0]   states = [0.0, 1.0]

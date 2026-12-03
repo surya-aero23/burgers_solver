@@ -1,0 +1,21 @@
+# Irreversibility, run A: one shock (1 | 0) at x = 0.
+# Compare with irreversibility_B: same mass, identical solution from t = 2 on.
+
+run_tests           = false
+run_problem         = true
+
+problem_name        = irreversibility_A
+flux                = burgers
+jump_positions      = [0.0]
+states              = [1.0, 0.0]
+
+spacings            = [0.5, 0.25, 0.125]
+precision           = float64
+
+final_time          = 4.0
+number_of_snapshots = 41
+x_min               = -2.0
+x_max               = 4.0
+number_of_points    = 2001
+output_directory    = results
+plot                = true

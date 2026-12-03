@@ -1,0 +1,21 @@
+# L1 contraction, run A: states 2, -1, 1 with jumps at 0 and 1.
+# Compare with contraction_B: the L1 distance may never grow (Kruzkov).
+
+run_tests           = false
+run_problem         = true
+
+problem_name        = contraction_A
+flux                = burgers
+jump_positions      = [0.0, 1.0]
+states              = [2.0, -1.0, 1.0]
+
+spacings            = [0.25, 0.0625]
+precision           = float64
+
+final_time          = 8.0
+number_of_snapshots = 81
+x_min               = -2.0
+x_max               = 14.0
+number_of_points    = 2001
+output_directory    = results
+plot                = true
